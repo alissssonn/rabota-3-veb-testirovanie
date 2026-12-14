@@ -1,0 +1,5 @@
+selenium>=4.27,<5
+pytest>=8.4,<10
+selene==2.0.0rc10
+requests>=2.32,<3
+pytest-html>=4.1,<5
